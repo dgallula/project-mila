@@ -1,0 +1,115 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="מוהל דוד גלולה - מוהל בירושלים | ברית מילה במסורת ובמסירות">
+  <!-- Hero Section -->
+  <section class="relative h-[90vh] bg-[#2c1810]">
+    <img 
+      src="https://images.unsplash.com/photo-1542743408-218cc173cda0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80"
+      alt="נוף ירושלים" 
+      class="absolute inset-0 w-full h-full object-cover object-center"
+    />
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="relative container mx-auto px-4 h-full flex items-center">
+      <div class="max-w-3xl">
+        <h1 class="text-4xl md:text-6xl font-playfair font-bold text-cream mb-8 leading-tight">
+          ברית מילה בירושלים – מסורת, מסירות ומקצועיות
+        </h1>
+        <p class="text-xl md:text-2xl text-cream/90 mb-12 font-light">
+          מוהל מקצועי שהוכשר במוסד היוקרתי <em>ברית יוסף יצחק</em> בישראל. מוהל מוסמך מטעם הרבנות הראשית לירושלים משנת 2011.
+        </p>
+        <a 
+          href="/contact" 
+          class="inline-block bg-cream text-[#2c1810] font-semibold py-4 px-8 rounded-full hover:bg-cream/90 transition-colors"
+        >
+          צור קשר
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="py-24 bg-cream">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-center text-[#2c1810] mb-16">
+        שירותים ומומחיות
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div class="bg-white p-8 rounded-2xl shadow-sm">
+          <img 
+            src="/images/image_6487327 (6).JPG"
+            alt="מסורת ברית מילה"
+            class="w-full h-48 object-cover rounded-lg mb-6"
+          />
+          <h3 class="text-2xl font-playfair font-semibold mb-4 text-[#2c1810]">מסורת</h3>
+          <p class="text-[#2c1810]/80">שמירה על המסורת העתיקה בכבוד ובהקפדה</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-sm">
+          <img 
+            src="https://hamoyhel.com/wp-content/uploads/elementor/thumbs/189080b68bed4facb0e812b493d27115-qzeifb2glbyj4ofxs5x96j0jm64250750lvp57ydr4.jpg" 
+            alt="ניסיון בברית מילה" 
+            class="w-full h-48 object-cover rounded-lg mb-6"
+          />
+          <h3 class="text-2xl font-playfair font-semibold mb-4 text-[#2c1810]">ניסיון</h3>
+          <p class="text-[#2c1810]/80">למעלה מ-10 שנות ניסיון כמוהל מוסמך</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-sm">
+          <img 
+            src="/images/David.png.jpg"
+            alt="דוד גלולה - מוהל מוסמך"
+            class="w-full h-48 object-cover rounded-lg mb-6"
+          />
+          <h3 class="text-2xl font-playfair font-semibold mb-4 text-[#2c1810]">מסירות</h3>
+          <p class="text-[#2c1810]/80">גישה עדינה ומסורה לכל משפחה</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="py-24 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-center text-[#2c1810] mb-16">
+        הטקס בתמונות
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <img 
+          src="/images/mila.jpg"
+          alt="טקס ברית מילה"
+          class="w-full h-64 object-cover rounded-2xl shadow-sm hover:opacity-90 transition-opacity"
+        />
+        <img 
+          src="https://hamoyhel.com/wp-content/uploads/elementor/thumbs/08251e7dff2743e082131a65fffa51d8-qzeif6d9n5s3immrjlw4c278n8r82iohbym9qu5cm8.jpg" 
+          alt="רגע מהטקס" 
+          class="w-full h-64 object-cover rounded-2xl shadow-sm hover:opacity-90 transition-opacity"
+        />
+        <img 
+          src="/images/David.jpg"
+          alt="חגיגה משפחתית" 
+          class="w-full h-64 object-cover rounded-2xl shadow-sm hover:opacity-90 transition-opacity"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="py-24 bg-[#2c1810]">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-cream mb-8">
+        התכוננו לרגע המשמעותי הזה
+      </h2>
+      <p class="text-xl text-cream/80 mb-12">
+        צרו קשר כדי לתאם את ברית המילה של בנכם
+      </p>
+      <a 
+        href="/contact" 
+        class="inline-block bg-cream text-[#2c1810] font-semibold py-4 px-8 rounded-full hover:bg-cream/90 transition-colors"
+      >
+        קביעת תור
+      </a>
+    </div>
+  </section>
+</Layout>
+
+
